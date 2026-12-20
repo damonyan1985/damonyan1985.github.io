@@ -23,7 +23,7 @@
     <link href="css/switch.css" rel="stylesheet" type="text/css" />
     <link href="css/sys-style.css" rel="stylesheet" type="text/css" />
     <link href="css/video/video-style.css" rel="stylesheet" type="text/css" />
-    <script src="js/thirdparty/jquery.js" type="text/javascript"></script>
+    <link href="css/window.css" rel="stylesheet" type="text/css" />
     <script type="text/javascript">
         (function () {
           var html = document.documentElement;
@@ -35,10 +35,10 @@
 <body class="body">
 <div id="root"></div>
 <script type="text/javascript">
-  const kHostPath = '/';
-  const kPlaylistUrl = `/json/playlist.json`;
+  window.__BOYIA_ROOT_APP__ = 'index';
+  window.__BOYIA_ROOT_ELEMENT__ = '#root';
 </script>
-<script type="text/javascript" src="js/minify/dist/index.min.js">
+<script type="text/javascript" src="./js/minify/dist/boyia-worker.js">
 </script>
 </body>
 </html>
