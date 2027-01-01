@@ -140,3 +140,61 @@
 img[src=""], img:not([src]){
     opacity:0;
 }
+
+/* Markdown 可视化编辑器的文档内容样式：
+   contenteditable 里的标签由浏览器生成，走不了行内样式，统一在这里定义 */
+.bw-md-doc { outline: none; word-break: break-word; }
+.bw-md-doc:focus { outline: none; }
+.bw-md-doc h1,
+.bw-md-doc h2,
+.bw-md-doc h3,
+.bw-md-doc h4 { font-weight: 700; line-height: 1.35; margin: 0.9rem 0 0.7rem; color: #111827; }
+.bw-md-doc h1 { font-size: 1.9rem; }
+.bw-md-doc h2 { font-size: 1.5rem; }
+.bw-md-doc h3 { font-size: 1.28rem; }
+.bw-md-doc h4 { font-size: 1.12rem; }
+.bw-md-doc p { margin: 0 0 0.8rem; line-height: 1.9; }
+.bw-md-doc ul,
+.bw-md-doc ol { margin: 0 0 0.9rem 1.5rem; padding: 0; }
+.bw-md-doc li { margin-bottom: 0.25rem; line-height: 1.8; }
+.bw-md-doc blockquote {
+    margin: 0 0 0.9rem;
+    padding-left: 0.9rem;
+    border-left: 0.22rem solid #2563EB;
+    color: #57606A;
+}
+.bw-md-doc code {
+    font-family: "JetBrains Mono","Consolas","Menlo",monospace;
+    font-size: 0.92em;
+    padding: 0.06rem 0.3rem;
+    border-radius: 0.25rem;
+    background-color: #F0F2F5;
+}
+.bw-md-doc pre {
+    padding: 0.8rem 0.9rem;
+    margin: 0 0 0.9rem;
+    border-radius: 0.35rem;
+    background-color: #F3F4F6;
+    overflow-x: auto;
+}
+.bw-md-doc pre code { background: none; padding: 0; }
+.bw-md-doc table { border-collapse: collapse; width: 100%; margin: 0 0 0.9rem; }
+.bw-md-doc th,
+.bw-md-doc td { border: 0.06rem solid #E5E7EB; padding: 0.4rem 0.6rem; text-align: left; }
+.bw-md-doc th { background-color: #F3F4F6; font-weight: 700; }
+.bw-md-doc hr { border: none; height: 0.08rem; background-color: #E5E7EB; margin: 1.2rem 0; }
+.bw-md-doc a { color: #2563EB; text-decoration: underline; }
+.bw-md-doc img { max-width: 100%; }
+
+/* 深色主题下的文档内容 */
+.bw-md-doc-dark h1,
+.bw-md-doc-dark h2,
+.bw-md-doc-dark h3,
+.bw-md-doc-dark h4 { color: #FFFFFF; }
+.bw-md-doc-dark blockquote { color: #9AA4AE; }
+.bw-md-doc-dark code { background-color: #2A3036; }
+.bw-md-doc-dark pre { background-color: #20252A; }
+.bw-md-doc-dark th,
+.bw-md-doc-dark td { border-color: #2C3238; }
+.bw-md-doc-dark th { background-color: #20252A; }
+.bw-md-doc-dark hr { background-color: #2C3238; }
